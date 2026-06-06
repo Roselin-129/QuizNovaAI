@@ -1,0 +1,6 @@
+@QuizNova.API_HostAddress = http://localhost:5113
+
+GET {{QuizNova.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
